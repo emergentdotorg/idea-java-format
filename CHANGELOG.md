@@ -1,6 +1,6 @@
 <!-- Keep a Changelog guide -> https://keepachangelog.com -->
 
-# idea-java-format Changelog
+# emergent-java-format Changelog
 
 ## [Unreleased]
 ### Added

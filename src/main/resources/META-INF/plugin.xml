@@ -1,15 +1,15 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
-    <id>com.github.pwoodworth.ideajavaformat</id>
-    <name>idea-java-format</name>
-    <vendor>pwoodworth</vendor>
+    <id>org.emergent.java.format</id>
+    <name>emergent-java-format</name>
+    <vendor>Emergent.org</vendor>
 
     <depends>com.intellij.modules.platform</depends>
 
     <resource-bundle>messages.MyBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.pwoodworth.ideajavaformat.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.pwoodworth.ideajavaformat.startup.MyProjectActivity" />
+        <toolWindow factoryClass="org.emergent.idea.format.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
+        <postStartupActivity implementation="org.emergent.idea.format.startup.MyProjectActivity" />
     </extensions>
 </idea-plugin>

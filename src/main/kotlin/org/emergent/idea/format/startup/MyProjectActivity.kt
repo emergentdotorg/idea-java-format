@@ -1,4 +1,4 @@
-package com.github.pwoodworth.ideajavaformat.startup
+package org.emergent.idea.format.startup
 
 import com.intellij.openapi.diagnostic.thisLogger
 import com.intellij.openapi.project.Project

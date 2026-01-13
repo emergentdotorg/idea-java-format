@@ -1,4 +1,4 @@
-package com.github.pwoodworth.ideajavaformat
+package org.emergent.idea.format
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls

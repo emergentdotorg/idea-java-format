@@ -1,9 +1,9 @@
-package com.github.pwoodworth.ideajavaformat.services
+package org.emergent.idea.format.services
 
 import com.intellij.openapi.components.Service
 import com.intellij.openapi.diagnostic.thisLogger
 import com.intellij.openapi.project.Project
-import com.github.pwoodworth.ideajavaformat.MyBundle
+import org.emergent.idea.format.MyBundle
 
 @Service(Service.Level.PROJECT)
 class MyProjectService(project: Project) {

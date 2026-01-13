@@ -1,4 +1,4 @@
-package com.github.pwoodworth.ideajavaformat.toolWindow
+package org.emergent.idea.format.toolWindow
 
 import com.intellij.openapi.components.service
 import com.intellij.openapi.diagnostic.thisLogger
@@ -8,8 +8,8 @@ import com.intellij.openapi.wm.ToolWindowFactory
 import com.intellij.ui.components.JBLabel
 import com.intellij.ui.components.JBPanel
 import com.intellij.ui.content.ContentFactory
-import com.github.pwoodworth.ideajavaformat.MyBundle
-import com.github.pwoodworth.ideajavaformat.services.MyProjectService
+import org.emergent.idea.format.MyBundle
+import org.emergent.idea.format.services.MyProjectService
 import javax.swing.JButton
 
 
